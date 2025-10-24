@@ -1,0 +1,59 @@
+*{
+    margin: 0px;
+    padding: 0px;
+     font-family: "Consolas", "Courier New", monospace;
+  
+ 
+}
+
+.container{
+ background: #9c529c;
+background: radial-gradient(circle, rgba(156, 82, 156, 1) 2%, rgba(43, 51, 120, 1) 89%, rgba(47, 47, 117, 1) 100%);
+height: 300px;
+width: 500px;
+border-radius: 15px;
+color: white;
+}
+.logo{
+    display: flex;
+    justify-content: space-between;
+    padding-left: 15px;
+   position:relative;top: 15px;
+}
+.log{
+ padding-left: 10px;
+     position:relative;top: 5px;
+}
+.num{
+    padding-left: 20px;
+    color: white;
+ position:relative;top: 1px;
+ letter-spacing:8px;
+}
+.nu{
+    position:relative;top: 5px;
+    padding-left: 60px;
+    font-size: 12px;
+}
+.he{
+    padding-left: 60px;
+    font-size: 10px;
+      position:relative;top: 8px;
+      display: flex;
+}
+.hee{
+    padding-left: 50px;
+   
+}
+.tt{
+    display: flex;
+   
+    padding-left:50px;
+     position:relative;top: 30px;
+}
+.tts{
+    position:relative;top: 1px;
+    padding-left: 300px;
+ 
+}
+
